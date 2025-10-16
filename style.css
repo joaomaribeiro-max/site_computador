@@ -1,0 +1,46 @@
+body{
+    background: linear-gradient(to right,
+    hsl(207, 98%, 52%),
+    rgb(105, 208, 248),
+    rgb(12, 76, 150),
+    rgb(0, 0, 255));
+    color: white;
+
+    color: white;
+    text-align: center;
+    font-size: 24px;
+}
+
+a{
+    text-decoration: none;
+    color: white;
+    margin-right: 16px;
+}
+a:hover{
+background-color: white;
+padding: 4px 8px;
+border-radius: 8px;
+
+}
+
+.map iframe{
+width: 300px;
+height: 300px;
+border: solid 1px white;
+border-radius: 8px;
+}
+
+.vid iframe{
+    width: 300px;
+height: 300px;
+border: solid 1px white;
+border-radius: 8px;
+
+}
+
+.foto1 img, .foto2 img{
+width: 300px;
+height: 300px;
+border: solid 1px white;
+border-radius: 8px;
+}
